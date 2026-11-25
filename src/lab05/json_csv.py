@@ -12,10 +12,10 @@ def json_to_csv(json_path: str, csv_path: str) -> None:
     src = Path(json_path)
     dst = Path(csv_path)
 
-    if src.suffix.lower() != ".json":
-        raise ValueError(f"Ожидался файл .json, получен: {json_path}")
-    if dst.suffix.lower() != ".csv":
-        raise ValueError(f"Ожидался файл .csv, получен: {csv_path}")
+    # if src.suffix.lower() != ".json":
+    #     raise ValueError(f"Ожидался файл .json, получен: {json_path}")
+    # if dst.suffix.lower() != ".csv":
+    #     raise ValueError(f"Ожидался файл .csv, получен: {csv_path}")
 
     
     if not src.exists():
