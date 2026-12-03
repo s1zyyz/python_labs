@@ -10,7 +10,7 @@ def bubble_sort(nums):
                 arr[j], arr[j + 1] = arr[j + 1], arr[j]
     return arr
 
-def insertion_sort(nums: list[int]) -> list[int]:
+def insertion_sort(nums):
     """Сортирует копию списка вставками в отсортированную часть."""
     result = nums.copy()
     for i in range(1, len(result)):

@@ -45,3 +45,6 @@ def two_sum_fast(nums, target):
             return (seen[need], i)
         seen[x] = i
     return None
+
+
+
