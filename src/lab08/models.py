@@ -50,6 +50,8 @@ def student_age(rec, today=None):
         age -= 1
     return age
 
+"" or date.today()
+
 
 def student_to_dict(rec):
     validate_student(rec)
