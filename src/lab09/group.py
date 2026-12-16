@@ -3,6 +3,18 @@ from pathlib import Path
 
 from src.lab08.models import STUDENT_FIELDS, student_from_dict, validate_student
 
+def save_students(path, students):
+    for student in students:
+        validate_student(student)
+
+    path = Path(path)
+    path.parent.mkdir(parents=True, exist_ok=True)
+
+    with path.open("w", encoding="utf-8", newline="") as file:
+        writer = csv.DictWriter(file, fieldnames=STUDENT_FIELDS)
+        writer.writeheader()
+        writer.writerows(students)
+
 
 def ensure_storage(path):
     path = Path(path)
@@ -35,17 +47,7 @@ def load_students(path):
     return students
 
 
-def save_students(path, students):
-    for student in students:
-        validate_student(student)
 
-    path = Path(path)
-    path.parent.mkdir(parents=True, exist_ok=True)
-
-    with path.open("w", encoding="utf-8", newline="") as file:
-        writer = csv.DictWriter(file, fieldnames=STUDENT_FIELDS)
-        writer.writeheader()
-        writer.writerows(students)
 
 
 def add_student(path, student):

@@ -214,16 +214,16 @@ if __name__ == "__main__":
 
 
 ### Добавление студента
-![Добавление студента](images/lab09/addst.png)
+![Добавление студента](../../images/lab09/addst.png)
 
 ### Список без сортировки
-![Список без сортировки](images/lab09/listwos.png)
+![Список без сортировки](../../images/lab09/listwos.png)
 
 ### Список с сортировкой по GPA
-![Список с сортировкой по GPA](images/lab09/listsort.png)
+![Список с сортировкой по GPA](../../images/lab09/listsort.png)
 
 ### Обновление GPA
-![Обновление GPA](images/lab09/upgpa.png)
+![Обновление GPA](../../images/lab09/upgpa.png)
 
 ### Удаление студента
-![Удаление студента](images/lab09/del.png)
+![Удаление студента](../../images/lab09/del.png)
